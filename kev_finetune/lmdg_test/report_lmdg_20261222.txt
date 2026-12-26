@@ -1,0 +1,70 @@
+
+Rule: WinRM to another host or wmic.exe
+  hops, source host            lateral 29/29 = 1.000 [0.883; 1.000]
+  hops, target host            lateral 1/26 = 0.038 [0.007; 0.189]
+  false: all benign            lateral 18/988 = 0.018 [0.012; 0.029]
+  false: random minutes        lateral 2/411 = 0.005 [0.001; 0.018]
+  false: benign WinRM          lateral 18/18 = 1.000 [0.824; 1.000]
+  false: benign Jump-Server    lateral 0/33 = 0.000 [0.000; 0.104]
+
+Rule: remote logon on host
+  hops, source host            lateral 0/29 = 0.000 [0.000; 0.117]
+  hops, target host            lateral 21/26 = 0.808 [0.621; 0.915]
+  false: all benign            lateral 284/988 = 0.287 [0.260; 0.316]
+  false: random minutes        lateral 63/411 = 0.153 [0.122; 0.191]
+  false: benign WinRM          lateral 6/18 = 0.333 [0.163; 0.563]
+  false: benign Jump-Server    lateral 0/33 = 0.000 [0.000; 0.104]
+
+Kev v4.1 seed 1, format B
+  hops, source host            lateral 0/29 = 0.000 [0.000; 0.117] | any attack 0/29 = 0.000 [0.000; 0.117]
+  hops, target host            lateral 0/26 = 0.000 [0.000; 0.129] | any attack 0/26 = 0.000 [0.000; 0.129]
+  false: all benign            lateral 19/988 = 0.019 [0.012; 0.030] | any attack 20/988 = 0.020 [0.013; 0.031]
+  false: random minutes        lateral 6/411 = 0.015 [0.007; 0.031] | any attack 7/411 = 0.017 [0.008; 0.035]
+  false: benign WinRM          lateral 0/18 = 0.000 [0.000; 0.176] | any attack 0/18 = 0.000 [0.000; 0.176]
+  false: benign Jump-Server    lateral 0/33 = 0.000 [0.000; 0.104] | any attack 0/33 = 0.000 [0.000; 0.104]
+  answers on hops: {'none': 29}
+
+Kev v4.1 seed 2, format B
+  hops, source host            lateral 0/29 = 0.000 [0.000; 0.117] | any attack 0/29 = 0.000 [0.000; 0.117]
+  hops, target host            lateral 0/26 = 0.000 [0.000; 0.129] | any attack 0/26 = 0.000 [0.000; 0.129]
+  false: all benign            lateral 0/988 = 0.000 [0.000; 0.004] | any attack 0/988 = 0.000 [0.000; 0.004]
+  false: random minutes        lateral 0/411 = 0.000 [0.000; 0.009] | any attack 0/411 = 0.000 [0.000; 0.009]
+  false: benign WinRM          lateral 0/18 = 0.000 [0.000; 0.176] | any attack 0/18 = 0.000 [0.000; 0.176]
+  false: benign Jump-Server    lateral 0/33 = 0.000 [0.000; 0.104] | any attack 0/33 = 0.000 [0.000; 0.104]
+  answers on hops: {'none': 29}
+
+Kev v4.1 seed 3, format B
+  hops, source host            lateral 0/29 = 0.000 [0.000; 0.117] | any attack 0/29 = 0.000 [0.000; 0.117]
+  hops, target host            lateral 5/26 = 0.192 [0.085; 0.379] | any attack 5/26 = 0.192 [0.085; 0.379]
+  false: all benign            lateral 21/988 = 0.021 [0.014; 0.032] | any attack 22/988 = 0.022 [0.015; 0.033]
+  false: random minutes        lateral 6/411 = 0.015 [0.007; 0.031] | any attack 7/411 = 0.017 [0.008; 0.035]
+  false: benign WinRM          lateral 0/18 = 0.000 [0.000; 0.176] | any attack 0/18 = 0.000 [0.000; 0.176]
+  false: benign Jump-Server    lateral 0/33 = 0.000 [0.000; 0.104] | any attack 0/33 = 0.000 [0.000; 0.104]
+  answers on hops: {'none': 29}
+
+Kev v4.1 seed 1, format A
+  hops, source host            lateral 0/29 = 0.000 [0.000; 0.117] | any attack 0/29 = 0.000 [0.000; 0.117]
+  hops, target host            lateral 0/26 = 0.000 [0.000; 0.129] | any attack 0/26 = 0.000 [0.000; 0.129]
+  false: all benign            lateral 0/988 = 0.000 [0.000; 0.004] | any attack 1/988 = 0.001 [0.000; 0.006]
+  false: random minutes        lateral 0/411 = 0.000 [0.000; 0.009] | any attack 0/411 = 0.000 [0.000; 0.009]
+  false: benign WinRM          lateral 0/18 = 0.000 [0.000; 0.176] | any attack 0/18 = 0.000 [0.000; 0.176]
+  false: benign Jump-Server    lateral 0/33 = 0.000 [0.000; 0.104] | any attack 0/33 = 0.000 [0.000; 0.104]
+  answers on hops: {'none': 29}
+
+Kev v4.1 seed 2, format A
+  hops, source host            lateral 0/29 = 0.000 [0.000; 0.117] | any attack 0/29 = 0.000 [0.000; 0.117]
+  hops, target host            lateral 0/26 = 0.000 [0.000; 0.129] | any attack 0/26 = 0.000 [0.000; 0.129]
+  false: all benign            lateral 0/988 = 0.000 [0.000; 0.004] | any attack 0/988 = 0.000 [0.000; 0.004]
+  false: random minutes        lateral 0/411 = 0.000 [0.000; 0.009] | any attack 0/411 = 0.000 [0.000; 0.009]
+  false: benign WinRM          lateral 0/18 = 0.000 [0.000; 0.176] | any attack 0/18 = 0.000 [0.000; 0.176]
+  false: benign Jump-Server    lateral 0/33 = 0.000 [0.000; 0.104] | any attack 0/33 = 0.000 [0.000; 0.104]
+  answers on hops: {'none': 29}
+
+Kev v4.1 seed 3, format A
+  hops, source host            lateral 0/29 = 0.000 [0.000; 0.117] | any attack 0/29 = 0.000 [0.000; 0.117]
+  hops, target host            lateral 0/26 = 0.000 [0.000; 0.129] | any attack 0/26 = 0.000 [0.000; 0.129]
+  false: all benign            lateral 0/988 = 0.000 [0.000; 0.004] | any attack 1/988 = 0.001 [0.000; 0.006]
+  false: random minutes        lateral 0/411 = 0.000 [0.000; 0.009] | any attack 0/411 = 0.000 [0.000; 0.009]
+  false: benign WinRM          lateral 0/18 = 0.000 [0.000; 0.176] | any attack 0/18 = 0.000 [0.000; 0.176]
+  false: benign Jump-Server    lateral 0/33 = 0.000 [0.000; 0.104] | any attack 0/33 = 0.000 [0.000; 0.104]
+  answers on hops: {'none': 29}

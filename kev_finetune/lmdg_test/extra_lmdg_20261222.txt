@@ -1,0 +1,38 @@
+B seed 1
+   source 29 {'none': 29} p(lateral) median 0.0000 max 0.0017 alert_soc>0.5: 0
+   target 26 {'none': 26} p(lateral) median 0.0596 max 0.4238 alert_soc>0.5: 0
+   benign 988 {'none': 968, 'lateral_movement': 19, 'credential_access': 1} p(lateral) median 0.0000 max 0.9789 alert_soc>0.5: 2
+   benign WinRM 18 {'none': 18} p(lateral) median 0.0000 max 0.1419 alert_soc>0.5: 0
+   false by host [(('DB-Server', 'lateral_movement'), 15), (('LMT-Servers-DC01', 'lateral_movement'), 3), (('DB-Server', 'credential_access'), 1), (('LMT-DEV-DC01', 'lateral_movement'), 1)]
+B seed 2
+   source 29 {'none': 29} p(lateral) median 0.0000 max 0.0002 alert_soc>0.5: 0
+   target 26 {'none': 26} p(lateral) median 0.0004 max 0.0080 alert_soc>0.5: 0
+   benign 988 {'none': 988} p(lateral) median 0.0000 max 0.4638 alert_soc>0.5: 0
+   benign WinRM 18 {'none': 18} p(lateral) median 0.0000 max 0.0003 alert_soc>0.5: 0
+   false by host []
+B seed 3
+   source 29 {'none': 29} p(lateral) median 0.0001 max 0.0076 alert_soc>0.5: 0
+   target 26 {'none': 21, 'lateral_movement': 5} p(lateral) median 0.0465 max 0.7955 alert_soc>0.5: 1
+   benign 988 {'none': 966, 'lateral_movement': 21, 'credential_access': 1} p(lateral) median 0.0000 max 0.9779 alert_soc>0.5: 5
+   benign WinRM 18 {'none': 18} p(lateral) median 0.0000 max 0.2949 alert_soc>0.5: 0
+   false by host [(('DB-Server', 'lateral_movement'), 17), (('LMT-Servers-DC01', 'lateral_movement'), 3), (('DB-Server', 'credential_access'), 1), (('LMT-DEV-DC01', 'lateral_movement'), 1)]
+  all seeds agree: 1016 / 1043
+A seed 1
+   source 29 {'none': 29} p(lateral) median 0.0000 max 0.0000 alert_soc>0.5: 0
+   target 26 {'none': 26} p(lateral) median 0.0000 max 0.0000 alert_soc>0.5: 0
+   benign 988 {'none': 987, 'reconnaissance': 1} p(lateral) median 0.0000 max 0.0284 alert_soc>0.5: 1
+   benign WinRM 18 {'none': 18} p(lateral) median 0.0000 max 0.0000 alert_soc>0.5: 0
+   false by host [(('LMTWIN10-05', 'reconnaissance'), 1)]
+A seed 2
+   source 29 {'none': 29} p(lateral) median 0.0000 max 0.0000 alert_soc>0.5: 0
+   target 26 {'none': 26} p(lateral) median 0.0000 max 0.0000 alert_soc>0.5: 0
+   benign 988 {'none': 988} p(lateral) median 0.0000 max 0.0058 alert_soc>0.5: 1
+   benign WinRM 18 {'none': 18} p(lateral) median 0.0000 max 0.0000 alert_soc>0.5: 0
+   false by host []
+A seed 3
+   source 29 {'none': 29} p(lateral) median 0.0000 max 0.0241 alert_soc>0.5: 2
+   target 26 {'none': 26} p(lateral) median 0.0000 max 0.0000 alert_soc>0.5: 0
+   benign 988 {'none': 987, 'credential_access': 1} p(lateral) median 0.0000 max 0.0109 alert_soc>0.5: 1
+   benign WinRM 18 {'none': 18} p(lateral) median 0.0000 max 0.0000 alert_soc>0.5: 0
+   false by host [(('LMTWIN10-05', 'credential_access'), 1)]
+  all seeds agree: 1042 / 1043
